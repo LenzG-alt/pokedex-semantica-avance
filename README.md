@@ -1,8 +1,7 @@
-# Avance 1 — Ontología y datos RDF del dominio Pokémon
+# Ontología y datos RDF del dominio Pokémon
 
 **Web Semántica y Ontologías · Proyecto final**
-Continuación directa de la propuesta de la semana 13 (espacio de nombres
-`http://ejemplo.org/pokedex#`).
+Continuación directa de la propuesta de la semana 13
 
 ## Contenido del repositorio
 
