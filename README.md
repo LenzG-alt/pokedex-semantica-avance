@@ -26,34 +26,3 @@ pip install rdflib owlrl
 ```bash
 python3 prueba_rdflib.py
 ```
-
-El script usa rutas relativas: debe ejecutarse desde esta carpeta.
-
-## Apertura de la ontología en Protégé
-
-1. Abrir `ontologia_pokedex.owl` (File → Open).
-2. Los datos declaran `owl:imports <http://ejemplo.org/pokedex>`; para ver
-   individuos y ontología juntos, abrir también `datos_pokemon.ttl`
-   (Protégé lo acepta como Turtle) o colocar ambos archivos en la misma
-   carpeta y activar la resolución de import en
-   `File → Preferences → New Projects → Resolve imports`.
-3. En la vista *DL Query* o con el razonador (HermiT) puede comprobarse que
-   `Recuperación`, `Aromaterapia` y `Respiro` quedan clasificados como
-   `MovimientoDeCuracion`, y que las 7 clases base son consistentes entre sí
-   (disjunción sin violaciones).
-
-## Enlaces de GitHub
-
-Los archivos se publicarán en el repositorio del equipo; los enlaces
-correspondientes a cada entregable se añadirán en la entrega de la
-asignatura.
-
-## Notas de modelado
-
-- La efectividad de tipos se modela entre clases de `Tipo`
-  (`debilContra`, `resistenteContra`), no como atributos de la especie.
-- `nombre` y `descripcion` no declaran dominio a propósito: aplican a
-  cualquier recurso del dominio y están alineadas con `schema:name` y
-  `schema:description`.
-- Los enlaces `owl:sameAs` representan la misma **especie** (forma base),
-  no ejemplares concretos de otras obras.
