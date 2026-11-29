@@ -7,7 +7,7 @@ Continuación directa de la propuesta de la semana 13 (espacio de nombres
 ## Contenido del repositorio
 
 | Archivo | Formato |
-|---|---|---|
+|---|---|
 | `ontologia_pokedex.owl` | RDF/XML (Protégé) | 
 | `datos_pokemon.ttl` | Turtle |
 | `prueba_rdflib.py` | Python | 
