@@ -66,7 +66,6 @@
 :lucario    owl:sameAs  dbr:Lucario .
 
 # Enlaces con la fuente externa del proyecto (PokeAPI), patrón
-# previsto en la propuesta de la semana 13: la especie 129 y la 130
 # son exactamente Magikarp y Gyarados en el catálogo canónico.
 :magikarp   owl:sameAs  <https://pokeapi.co/api/v2/pokemon-species/129/> .
 :gyarados   owl:sameAs  <https://pokeapi.co/api/v2/pokemon-species/130/> .
